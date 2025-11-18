@@ -2,110 +2,94 @@ package org.example;
 
 // 招聘信息数据类
 public class WorkInf {
-    // 招聘链接
-    private String url;
-    // 工作名
-    private String workName;
-    // 薪水
-    private String workSalary;
-    // 工作地址
-    private String workAddress;
-    // 工作内容
-    private String workContent;
-    // 要求工作年限
-    private String workYear;
-    // 学历
-    private String graduate;
-    // 招聘人什么时候活跃
-    private String HRTime;
-    // 公司名
-    private String companyName;
+    private String title;
+    private String salary;
+    private String company;
+    private String industry;
+    private String companyScale;
+    private String companyAddress;
+    private String experience;
+    private String education;
+    private String description;
 
-    // Getter和Setter方法
-    public String getUrl() {
-        return url;
+    // 职位名称
+    public String getTitle() {
+        return title;
     }
 
-    public void setUrl(String url) {
-        this.url = url;
+    public void setTitle(String title) {
+        this.title = title;
     }
 
-    public String getWorkName() {
-        return workName;
+    // 薪资信息
+    public String getSalary() {
+        return salary;
     }
 
-    public void setWorkName(String workName) {
-        this.workName = workName;
+    public void setSalary(String salary) {
+        this.salary = salary;
     }
 
-    public String getWorkSalary() {
-        return workSalary;
+    // 公司名称
+    public String getCompany() {
+        return company;
     }
 
-    public void setWorkSalary(String workSalary) {
-        this.workSalary = workSalary;
+    public void setCompany(String company) {
+        this.company = company;
     }
 
-    public String getWorkAddress() {
-        return workAddress;
+    // 公司行业
+    public String getIndustry() {
+        return industry;
     }
 
-    public void setWorkAddress(String workAddress) {
-        this.workAddress = workAddress;
+    public void setIndustry(String industry) {
+        this.industry = industry;
     }
 
-    public String getWorkContent() {
-        return workContent;
+    // 公司规模
+    public String getCompanyScale() {
+        return companyScale;
     }
 
-    public void setWorkContent(String workContent) {
-        this.workContent = workContent;
+    public void setCompanyScale(String companyScale) {
+        this.companyScale = companyScale;
     }
 
-    public String getWorkYear() {
-        return workYear;
+    // 公司地址
+    public String getCompanyAddress() {
+        return companyAddress;
     }
 
-    public void setWorkYear(String workYear) {
-        this.workYear = workYear;
+    public void setCompanyAddress(String companyAddress) {
+        this.companyAddress = companyAddress;
     }
 
-    public String getGraduate() {
-        return graduate;
+    // 经验要求
+    public String getExperience() {
+        return experience;
     }
 
-    public void setGraduate(String graduate) {
-        this.graduate = graduate;
+    public void setExperience(String experience) {
+        this.experience = experience;
     }
 
-    public String getHRTime() {
-        return HRTime;
+    // 学历要求
+    public String getEducation() {
+        return education;
     }
 
-    public void setHRTime(String HRTime) {
-        this.HRTime = HRTime;
+    public void setEducation(String education) {
+        this.education = education;
     }
 
-    public String getCompanyName() {
-        return companyName;
+    // 职位描述
+    public String getDescription() {
+        return description;
     }
 
-    public void setCompanyName(String companyName) {
-        this.companyName = companyName;
-    }
-
-    @Override
-    public String toString() {
-        return "WorkInf{" +
-                "url='" + url + '\'' +
-                ", workName='" + workName + '\'' +
-                ", workSalary='" + workSalary + '\'' +
-                ", workAddress='" + workAddress + '\'' +
-                ", workContent='" + workContent + '\'' +
-                ", workYear='" + workYear + '\'' +
-                ", graduate='" + graduate + '\'' +
-                ", HRTime='" + HRTime + '\'' +
-                ", companyName='" + companyName + '\'' +
-                '}';
+    public void setDescription(String description) {
+        this.description = description;
     }
 }
