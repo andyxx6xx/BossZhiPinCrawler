@@ -20,6 +20,20 @@ public class WorkInf {
     private String HRTime;
     // 公司名
     private String companyName;
+    // 城市
+    private String city;
+    // 公司类型
+    private String companyType;
+    // 公司规模
+    private String companySize;
+    // 公司行业
+    private String companyIndustry;
+    // 工作详情
+    private String workDetail;
+    // 技能要求
+    private String skill;
+    // 公司福利
+    private String companyWelfare;
 
     // Getter和Setter方法
     public String getUrl() {
@@ -94,6 +108,62 @@ public class WorkInf {
         this.companyName = companyName;
     }
 
+    public String getCity() {
+        return city;
+    }
+
+    public void setCity(String city) {
+        this.city = city;
+    }
+
+    public String getCompanyType() {
+        return companyType;
+    }
+
+    public void setCompanyType(String companyType) {
+        this.companyType = companyType;
+    }
+
+    public String getCompanySize() {
+        return companySize;
+    }
+
+    public void setCompanySize(String companySize) {
+        this.companySize = companySize;
+    }
+
+    public String getCompanyIndustry() {
+        return companyIndustry;
+    }
+
+    public void setCompanyIndustry(String companyIndustry) {
+        this.companyIndustry = companyIndustry;
+    }
+
+    public String getWorkDetail() {
+        return workDetail;
+    }
+
+    public void setWorkDetail(String workDetail) {
+        this.workDetail = workDetail;
+    }
+
+    public String getSkill() {
+        return skill;
+    }
+
+    public void setSkill(String skill) {
+        this.skill = skill;
+    }
+
+    public String getCompanyWelfare() {
+        return companyWelfare;
+    }
+
+    public void setCompanyWelfare(String companyWelfare) {
+        this.companyWelfare = companyWelfare;
+    }
+
     @Override
     public String toString() {
         return "WorkInf{" +
@@ -106,6 +176,13 @@ public class WorkInf {
                 ", graduate='" + graduate + '\'' +
                 ", HRTime='" + HRTime + '\'' +
                 ", companyName='" + companyName + '\'' +
+                ", city='" + city + '\'' +
+                ", companyType='" + companyType + '\'' +
+                ", companySize='" + companySize + '\'' +
+                ", companyIndustry='" + companyIndustry + '\'' +
+                ", workDetail='" + workDetail + '\'' +
+                ", skill='" + skill + '\'' +
+                ", companyWelfare='" + companyWelfare + '\'' +
                 '}';
     }
 }
